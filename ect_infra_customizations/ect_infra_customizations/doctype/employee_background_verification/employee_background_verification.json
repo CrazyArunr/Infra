@@ -1,0 +1,85 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:employee",
+ "creation": "2024-05-06 12:47:50.786669",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "employee",
+  "column_break_xh6yj",
+  "verification",
+  "section_break_9vnmj",
+  "employee_background_verification_detail",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "depends_on": "eval:doc.employee;",
+   "fieldname": "employee_background_verification_detail",
+   "fieldtype": "Table",
+   "label": "Employee Background Verification Detail",
+   "options": "Employee Background Verification Detail"
+  },
+  {
+   "fieldname": "employee",
+   "fieldtype": "Link",
+   "label": "Employee",
+   "options": "Employee",
+   "unique": 1
+  },
+  {
+   "fieldname": "section_break_9vnmj",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Employee Background Verification",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "depends_on": "eval:doc.employee;",
+   "fieldname": "verification",
+   "fieldtype": "Select",
+   "label": "Verification",
+   "options": "\nPending\nCompleted"
+  },
+  {
+   "fieldname": "column_break_xh6yj",
+   "fieldtype": "Column Break"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2024-07-08 12:23:46.395649",
+ "modified_by": "Administrator",
+ "module": "Ect Infra Customizations",
+ "name": "Employee Background Verification",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

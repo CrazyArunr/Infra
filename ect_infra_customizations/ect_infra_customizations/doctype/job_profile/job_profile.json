@@ -1,0 +1,406 @@
+{
+ "actions": [],
+ "autoname": "format:{company_letter}-{business_unit_short_form}-{YYYY}-{MM}-{JC}-{###}",
+ "creation": "2024-02-13 13:05:18.890795",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "job_profile_detail_section",
+  "job_classification",
+  "tender_code",
+  "physical_location",
+  "company_name",
+  "company_letter",
+  "column_break_rdhyn",
+  "financial_year",
+  "business_unit",
+  "business_unit_short_form",
+  "business_group",
+  "date",
+  "job_code",
+  "number",
+  "house_number",
+  "job_warehouse_code",
+  "section_break_jo9nf",
+  "segment",
+  "cluster",
+  "job_short_description",
+  "column_break_hcjpo",
+  "job_description",
+  "section_break_hfq4h",
+  "column_break_r9kid",
+  "tab_break_1gcms",
+  "contract_deatil_section",
+  "contract_no",
+  "contract_date",
+  "contract_start_date",
+  "contract_end_date",
+  "contract_duration",
+  "column_break_rv0kw",
+  "currency_unit",
+  "contract_value",
+  "contract_currency",
+  "contract_value_exgst",
+  "address_tab",
+  "address_section",
+  "address",
+  "bill_address",
+  "warehouse_address",
+  "column_break_o0k1o",
+  "store_address",
+  "store2_address",
+  "attachments_section",
+  "attach_file_1",
+  "attach_file_2",
+  "attach_file_3",
+  "description",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "job_profile_detail_section",
+   "fieldtype": "Section Break",
+   "label": "Job Profile Detail"
+  },
+  {
+   "fieldname": "job_classification",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Job Classification",
+   "options": "Job Classification",
+   "reqd": 1
+  },
+  {
+   "fieldname": "tender_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Tender Code",
+   "reqd": 1
+  },
+  {
+   "fieldname": "physical_location",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Physical Location",
+   "options": "Physical Location",
+   "reqd": 1
+  },
+  {
+   "fieldname": "company_name",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Company Name",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "company_name.abbr",
+   "fieldname": "company_letter",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Company Letter"
+  },
+  {
+   "fieldname": "column_break_rdhyn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "financial_year",
+   "fieldtype": "Link",
+   "label": "Financial year",
+   "options": "Fiscal Year",
+   "reqd": 1
+  },
+  {
+   "fieldname": "business_unit",
+   "fieldtype": "Link",
+   "label": "Business Unit",
+   "options": "Business Unit",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "business_unit.short_form",
+   "fieldname": "business_unit_short_form",
+   "fieldtype": "Data",
+   "label": "Business Unit Short Form",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "business_group",
+   "fieldtype": "Link",
+   "label": "Business Group",
+   "options": "Business Group",
+   "reqd": 1
+  },
+  {
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "label": " Tender Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "number",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Code Number"
+  },
+  {
+   "fieldname": "house_number",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Warehouse Number"
+  },
+  {
+   "fieldname": "job_code",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Job Code"
+  },
+  {
+   "fieldname": "job_warehouse_code",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Job Warehouse Code"
+  },
+  {
+   "fieldname": "section_break_jo9nf",
+   "fieldtype": "Section Break",
+   "label": "Location"
+  },
+  {
+   "fieldname": "segment",
+   "fieldtype": "Link",
+   "label": "Segment",
+   "options": "Segment",
+   "reqd": 1
+  },
+  {
+   "fieldname": "cluster",
+   "fieldtype": "Link",
+   "label": "Cluster",
+   "options": "Cluster",
+   "reqd": 1
+  },
+  {
+   "fieldname": "job_short_description",
+   "fieldtype": "Data",
+   "label": "Job Short Description",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_hcjpo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "job_description",
+   "fieldtype": "Small Text",
+   "label": "Job Description",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_hfq4h",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_r9kid",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Job Profile",
+   "print_hide": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "tab_break_1gcms",
+   "fieldtype": "Tab Break",
+   "label": "Contract "
+  },
+  {
+   "fieldname": "contract_deatil_section",
+   "fieldtype": "Section Break",
+   "label": "Contract Detail"
+  },
+  {
+   "fieldname": "contract_no",
+   "fieldtype": "Data",
+   "label": " Contract No"
+  },
+  {
+   "fieldname": "contract_date",
+   "fieldtype": "Date",
+   "label": "Contract Date"
+  },
+  {
+   "fieldname": "contract_start_date",
+   "fieldtype": "Date",
+   "label": " Contract Start Date"
+  },
+  {
+   "fieldname": "contract_end_date",
+   "fieldtype": "Date",
+   "label": " Contract End Date"
+  },
+  {
+   "fieldname": "contract_duration",
+   "fieldtype": "Data",
+   "label": " Contract Duration"
+  },
+  {
+   "fieldname": "column_break_rv0kw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "contract_currency",
+   "fieldtype": "Data",
+   "label": " Contract Currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "currency_unit",
+   "fieldtype": "Link",
+   "label": " Currency Unit",
+   "options": "Currency"
+  },
+  {
+   "fieldname": "contract_value_exgst",
+   "fieldtype": "Currency",
+   "label": "Contract Value EX.GST"
+  },
+  {
+   "fieldname": "address_tab",
+   "fieldtype": "Tab Break",
+   "label": "Address"
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Link",
+   "label": "Primary Address",
+   "options": "Address"
+  },
+  {
+   "fieldname": "bill_address",
+   "fieldtype": "Link",
+   "label": "Bill Address",
+   "options": "Address"
+  },
+  {
+   "fieldname": "warehouse_address",
+   "fieldtype": "Link",
+   "label": "Warehouse Address",
+   "options": "Address"
+  },
+  {
+   "fieldname": "column_break_o0k1o",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "store_address",
+   "fieldtype": "Link",
+   "label": "Store Address",
+   "options": "Address"
+  },
+  {
+   "fieldname": "store2_address",
+   "fieldtype": "Link",
+   "label": "Store2 Address",
+   "options": "Address"
+  },
+  {
+   "fieldname": "attachments_section",
+   "fieldtype": "Section Break",
+   "label": "Attachments"
+  },
+  {
+   "fieldname": "attach_file_1",
+   "fieldtype": "Attach",
+   "label": "Attach File 1"
+  },
+  {
+   "fieldname": "attach_file_2",
+   "fieldtype": "Attach",
+   "label": "Attach File 2"
+  },
+  {
+   "fieldname": "attach_file_3",
+   "fieldtype": "Attach",
+   "label": "Attach File 3"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Job Profile",
+   "print_hide": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "contract_value",
+   "fieldtype": "Currency",
+   "label": "Contract Value"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "address_section",
+   "fieldtype": "Section Break",
+   "label": "Address"
+  }
+ ],
+ "is_submittable": 1,
+ "links": [
+  {
+   "link_doctype": "Job Register",
+   "link_fieldname": "job_request_no"
+  },
+  {
+   "is_child_table": 1,
+   "link_doctype": "Dynamic Link",
+   "link_fieldname": "link_name",
+   "parent_doctype": "Address",
+   "table_fieldname": "links"
+  }
+ ],
+ "modified": "2025-07-18 18:00:37.078064",
+ "modified_by": "Administrator",
+ "module": "Ect Infra Customizations",
+ "name": "Job Profile",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [
+  {
+   "color": "Yellow",
+   "title": "Draft"
+  }
+ ],
+ "track_changes": 1,
+ "track_seen": 1,
+ "track_views": 1
+}

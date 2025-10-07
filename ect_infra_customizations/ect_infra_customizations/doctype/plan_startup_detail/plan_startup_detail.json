@@ -1,0 +1,133 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-07-08 14:29:35.678255",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "contract_value",
+  "request_amount",
+  "sanctioned_amount",
+  "provisoned_amount",
+  "committed_amount",
+  "balance_amount",
+  "column_break_g3lc7",
+  "elapsed",
+  "balance",
+  "over_run",
+  "edition",
+  "edition_date",
+  "project_startup_request_no",
+  "amendment__no",
+  "cum_amount"
+ ],
+ "fields": [
+  {
+   "fieldname": "contract_value",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Contract Value",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "request_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Request Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sanctioned_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Sanctioned Amount"
+  },
+  {
+   "fieldname": "provisoned_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Provisoned Amount"
+  },
+  {
+   "fieldname": "committed_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Committed Amount"
+  },
+  {
+   "fieldname": "balance_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Balance Amount"
+  },
+  {
+   "fieldname": "column_break_g3lc7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "elapsed",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Elapsed"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "balance",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Balance"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "over_run",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Over Run"
+  },
+  {
+   "fieldname": "edition",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Edition"
+  },
+  {
+   "fieldname": "edition_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Edition Date"
+  },
+  {
+   "fieldname": "project_startup_request_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Project Startup Request No"
+  },
+  {
+   "fieldname": "amendment__no",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Amendment  No"
+  },
+  {
+   "fieldname": "cum_amount",
+   "fieldtype": "Currency",
+   "label": "Cum Amount"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-07-08 14:29:35.678255",
+ "modified_by": "Administrator",
+ "module": "Ect Infra Customizations",
+ "name": "Plan Startup Detail",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

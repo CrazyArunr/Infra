@@ -1,0 +1,108 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "naming_series:",
+ "creation": "2024-05-10 12:00:31.628229",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "job_no",
+  "month",
+  "column_break_bkelc",
+  "job_description",
+  "section_break_ysnmn",
+  "schedule_of_plant__machinery_requirement_detail",
+  "company_letter",
+  "business_unit",
+  "job_code",
+  "naming_series"
+ ],
+ "fields": [
+  {
+   "fieldname": "job_no",
+   "fieldtype": "Link",
+   "label": "Job No",
+   "options": "Job Register"
+  },
+  {
+   "fetch_from": "job_no.job_short_description",
+   "fieldname": "job_description",
+   "fieldtype": "Data",
+   "label": "Job Description"
+  },
+  {
+   "fieldname": "schedule_of_plant__machinery_requirement_detail",
+   "fieldtype": "Table",
+   "label": "Schedule Of Plant  Machinery Requirement Detail",
+   "options": "Schedule Of Plant  Machinery Requirement Detail"
+  },
+  {
+   "fieldname": "column_break_bkelc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_ysnmn",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fetch_from": "job_no.company_letter",
+   "fieldname": "company_letter",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Company letter"
+  },
+  {
+   "fetch_from": "job_no.business_unit",
+   "fieldname": "business_unit",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Business Unit"
+  },
+  {
+   "fetch_from": "job_no.job_code",
+   "fieldname": "job_code",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Job code"
+  },
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "naming"
+  },
+  {
+   "fieldname": "month",
+   "fieldtype": "Link",
+   "label": "Month",
+   "options": "Months"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-07-19 14:15:14.826778",
+ "modified_by": "Administrator",
+ "module": "Ect Infra Customizations",
+ "name": "S3 Schedule Of Plant  Machinery Requirement",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,129 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "field:name1",
+ "creation": "2024-03-19 19:49:59.327231",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "group_code",
+  "group_description",
+  "group_code_description",
+  "material_class_name",
+  "material_class_code",
+  "column_break_sxn1f",
+  "material_type",
+  "material_type_code",
+  "category_description",
+  "category_code",
+  "name1"
+ ],
+ "fields": [
+  {
+   "fieldname": "group_code",
+   "fieldtype": "Link",
+   "label": "Material Category ",
+   "options": "Material Category",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "group_code.category_description",
+   "fieldname": "group_description",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Category Description"
+  },
+  {
+   "fetch_from": "group_code.material_category_code",
+   "fieldname": "group_code_description",
+   "fieldtype": "Data",
+   "label": "Category Code Description",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "material_class_name.material_class_code",
+   "fieldname": "material_class_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Material Class Code",
+   "read_only": 1
+  },
+  {
+   "fieldname": "material_class_name",
+   "fieldtype": "Link",
+   "label": "Material Class Name",
+   "options": "Material Class Name"
+  },
+  {
+   "fieldname": "material_type",
+   "fieldtype": "Link",
+   "label": "Material Type",
+   "options": "Material Type",
+   "reqd": 1
+  },
+  {
+   "fieldname": "material_type_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Material Type Code"
+  },
+  {
+   "fieldname": "category_description",
+   "fieldtype": "Data",
+   "label": "Group Description",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_sxn1f",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "category_code",
+   "fieldtype": "Data",
+   "label": "Group Code",
+   "read_only": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "name1",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Name",
+   "unique": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-08-03 11:56:55.369624",
+ "modified_by": "Administrator",
+ "module": "Ect Infra Customizations",
+ "name": "Material Group Category",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "category_description"
+}

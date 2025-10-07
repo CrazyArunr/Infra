@@ -1,0 +1,194 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-05-04 11:02:36.657030",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "project_code",
+  "project_management",
+  "project_name",
+  "service_order_no",
+  "service_order_date",
+  "column_break_ttpzq",
+  "service_order_period_start_date",
+  "service_order_period_end_date",
+  "last_amendment_no",
+  "amendment_date",
+  "amendment_type",
+  "rfq_selection",
+  "section_break_kydev",
+  "service_order_detail",
+  "detail_tab",
+  "type",
+  "currency",
+  "price_variation",
+  "column_break_ulfzk",
+  "service_group",
+  "ld_clause",
+  "bill_type",
+  "section_break_mdoyy",
+  "statutory_details_job",
+  "statutory_details_agency",
+  "subcontractor_service_order"
+ ],
+ "fields": [
+  {
+   "fieldname": "project_code",
+   "fieldtype": "Data",
+   "label": "Project Code"
+  },
+  {
+   "fieldname": "project_management",
+   "fieldtype": "Select",
+   "label": "Project Management",
+   "options": "Plan Startup\nProject ACE"
+  },
+  {
+   "fieldname": "project_name",
+   "fieldtype": "Data",
+   "label": "Project Name"
+  },
+  {
+   "fieldname": "service_order_no",
+   "fieldtype": "Data",
+   "label": "Service Order No"
+  },
+  {
+   "fieldname": "service_order_date",
+   "fieldtype": "Date",
+   "label": "Service Order Date"
+  },
+  {
+   "fieldname": "service_order_period_start_date",
+   "fieldtype": "Date",
+   "label": "Service Order Period Start Date"
+  },
+  {
+   "fieldname": "service_order_period_end_date",
+   "fieldtype": "Date",
+   "label": "Service Order Period End Date"
+  },
+  {
+   "fieldname": "last_amendment_no",
+   "fieldtype": "Int",
+   "label": "Last Amendment No"
+  },
+  {
+   "fieldname": "amendment_date",
+   "fieldtype": "Date",
+   "label": "Amendment Date"
+  },
+  {
+   "fieldname": "amendment_type",
+   "fieldtype": "Data",
+   "label": "Amendment Type"
+  },
+  {
+   "fieldname": "rfq_selection",
+   "fieldtype": "Data",
+   "label": "RFQ Selection"
+  },
+  {
+   "fieldname": "service_order_detail",
+   "fieldtype": "Table",
+   "label": "Service Order Detail",
+   "options": "Service Order Detail"
+  },
+  {
+   "fieldname": "column_break_ttpzq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_kydev",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "detail_tab",
+   "fieldtype": "Tab Break",
+   "label": "Service Order Detail"
+  },
+  {
+   "fieldname": "type",
+   "fieldtype": "Data",
+   "label": "Type"
+  },
+  {
+   "fieldname": "currency",
+   "fieldtype": "Currency",
+   "label": "Currency"
+  },
+  {
+   "fieldname": "price_variation",
+   "fieldtype": "Data",
+   "label": "Price Variation"
+  },
+  {
+   "fieldname": "column_break_ulfzk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "service_group",
+   "fieldtype": "Data",
+   "label": "Service Group"
+  },
+  {
+   "fieldname": "ld_clause",
+   "fieldtype": "Data",
+   "label": "LD Clause"
+  },
+  {
+   "fieldname": "bill_type",
+   "fieldtype": "Data",
+   "label": "Bill Type"
+  },
+  {
+   "fieldname": "section_break_mdoyy",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "statutory_details_job",
+   "fieldtype": "Table",
+   "label": "Statutory Details Job",
+   "options": "Statutory Details Job"
+  },
+  {
+   "fieldname": "statutory_details_agency",
+   "fieldtype": "Table",
+   "label": "Statutory Details Agency",
+   "options": "Statutory Details Job"
+  },
+  {
+   "fieldname": "subcontractor_service_order",
+   "fieldtype": "Table",
+   "label": "Subcontractor Service Order",
+   "options": "Subcontractor Service Order"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-05-04 14:14:36.590188",
+ "modified_by": "Administrator",
+ "module": "Ect Infra Customizations",
+ "name": "Service Order Creation",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

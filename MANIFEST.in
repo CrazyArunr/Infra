@@ -1,0 +1,18 @@
+include MANIFEST.in
+include requirements.txt
+include *.json
+include *.md
+include *.py
+include *.txt
+recursive-include ect_infra_customizations *.css
+recursive-include ect_infra_customizations *.csv
+recursive-include ect_infra_customizations *.html
+recursive-include ect_infra_customizations *.ico
+recursive-include ect_infra_customizations *.js
+recursive-include ect_infra_customizations *.json
+recursive-include ect_infra_customizations *.md
+recursive-include ect_infra_customizations *.png
+recursive-include ect_infra_customizations *.py
+recursive-include ect_infra_customizations *.svg
+recursive-include ect_infra_customizations *.txt
+recursive-exclude ect_infra_customizations *.pyc

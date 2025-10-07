@@ -1,0 +1,46 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-07-30 12:56:38.021706",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "deduction_type",
+  "descriptions",
+  "per"
+ ],
+ "fields": [
+  {
+   "fieldname": "deduction_type",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Deduction Type"
+  },
+  {
+   "fieldname": "descriptions",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Descriptions"
+  },
+  {
+   "fieldname": "per",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "%"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-07-30 13:09:08.753497",
+ "modified_by": "Administrator",
+ "module": "Ect Infra Customizations",
+ "name": "Standard Deductions",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

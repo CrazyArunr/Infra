@@ -1,0 +1,28 @@
+{
+ "attach_print": 0,
+ "channel": "System Notification",
+ "condition": "doc.department==\"Accounts\"",
+ "creation": "2024-04-29 14:42:11.644494",
+ "days_in_advance": 0,
+ "docstatus": 0,
+ "doctype": "Notification",
+ "document_type": "Employee",
+ "enabled": 1,
+ "event": "Save",
+ "idx": 0,
+ "is_standard": 1,
+ "message": "",
+ "modified": "2024-04-29 19:59:53.211098",
+ "modified_by": "Administrator",
+ "module": "Ect Infra Customizations",
+ "name": "Employee",
+ "owner": "Administrator",
+ "recipients": [
+  {
+   "receiver_by_role": "Approval Manager"
+  }
+ ],
+ "send_system_notification": 0,
+ "send_to_all_assignees": 0,
+ "subject": "{{ doc.name }}  employee joined"
+}

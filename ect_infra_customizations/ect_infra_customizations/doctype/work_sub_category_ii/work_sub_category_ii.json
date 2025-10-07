@@ -1,0 +1,74 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "naming_series:",
+ "creation": "2024-02-13 19:57:08.326814",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "work_sub_category_i",
+  "column_break_5as6z",
+  "work_sub_category2",
+  "name1"
+ ],
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "code"
+  },
+  {
+   "fieldname": "work_sub_category_i",
+   "fieldtype": "Link",
+   "label": "Work Sub Category I",
+   "options": "Work Sub Category I"
+  },
+  {
+   "fieldname": "work_sub_category2",
+   "fieldtype": "Data",
+   "label": "Work  Sub Category II"
+  },
+  {
+   "fieldname": "name1",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "name"
+  },
+  {
+   "fieldname": "column_break_5as6z",
+   "fieldtype": "Column Break"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-02-22 17:32:43.709028",
+ "modified_by": "Administrator",
+ "module": "Ect Infra Customizations",
+ "name": "Work Sub Category II",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "work_sub_category2"
+}

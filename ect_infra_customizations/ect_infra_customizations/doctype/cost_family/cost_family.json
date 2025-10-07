@@ -1,0 +1,125 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "naming_series:",
+ "creation": "2024-01-09 11:27:07.714599",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "project_codeerp_developer",
+  "column_break_vkrny",
+  "cost_family_name",
+  "created_by",
+  "amended_from",
+  "cost_family_code",
+  "default_value",
+  "cost_family_number"
+ ],
+ "fields": [
+  {
+   "fieldname": "project_codeerp_developer",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Project Code/Erp Developer",
+   "options": "ECTIS-ERP-DEV-HQ",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "cost_family_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Cost Family Name",
+   "no_copy": 1,
+   "reqd": 1,
+   "set_only_once": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "column_break_vkrny",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Series",
+   "no_copy": 1,
+   "options": "CDMT-.YYYY.-.MM.-CF-.###",
+   "set_only_once": 1
+  },
+  {
+   "fieldname": "created_by",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Created By"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Cost Family",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "cost_family_code",
+   "fieldtype": "Data",
+   "label": "Cost Family Code",
+   "read_only": 1
+  },
+  {
+   "default": "CF",
+   "fieldname": "default_value",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Default Value"
+  },
+  {
+   "fieldname": "cost_family_number",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Cost Family Number"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [
+  {
+   "link_doctype": "Cost Register",
+   "link_fieldname": "cost_family_request_no"
+  }
+ ],
+ "modified": "2024-06-29 11:06:46.492486",
+ "modified_by": "Administrator",
+ "module": "Ect Infra Customizations",
+ "name": "Cost Family",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "search_fields": "cost_family_code",
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "cost_family_name"
+}

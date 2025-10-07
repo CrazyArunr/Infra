@@ -1,0 +1,369 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:RC-{MM}-{YY}-{#####}",
+ "creation": "2024-05-15 18:02:58.497659",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "indirectdirect_cost_tab",
+  "project_code",
+  "request_creation_type",
+  "column_break_vkmcn",
+  "project_name",
+  "company",
+  "is_direct_purchase",
+  "section_break_mzbj5",
+  "project_type",
+  "request_type",
+  "boq_no",
+  "column_break_ot81u",
+  "cost_type",
+  "working_type",
+  "child_table_section_section",
+  "request_item",
+  "item_name",
+  "hsnsac_code",
+  "budget_amount",
+  "utilized_amount",
+  "balance_amount",
+  "column_break_jojgb",
+  "uom",
+  "last_purchase_rate",
+  "quantity",
+  "rate",
+  "amount",
+  "add",
+  "section_break_pkedc",
+  "plan_startup_details",
+  "section_break_zywpk",
+  "direct_cost_details",
+  "section_break_k1g1h",
+  "indirect_cost_details",
+  "tab_break_5ymlm",
+  "items",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "indirectdirect_cost_tab",
+   "fieldtype": "Tab Break",
+   "label": "Budget Allocation"
+  },
+  {
+   "depends_on": "eval:doc.cost_type==\"DC\" && doc.project_type==\"PROJECT ACE\"",
+   "fieldname": "request_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Request Type",
+   "options": "\nSupply\nSupply/Inspection/Testing/Commissioning\nExecution\nService"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Request Creation",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "section_break_mzbj5",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "project_code",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Project Code",
+   "options": "Job Register"
+  },
+  {
+   "depends_on": "eval:doc.project_type",
+   "fieldname": "cost_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Cost Type",
+   "options": "\nDC\nIDC"
+  },
+  {
+   "depends_on": "eval:doc.request_type",
+   "fieldname": "working_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Working Type",
+   "options": "Working Type ACE"
+  },
+  {
+   "fieldname": "column_break_ot81u",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "project_code.job_short_description",
+   "fieldname": "project_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Project Name",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.working_type",
+   "fieldname": "boq_no",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "BOQ No"
+  },
+  {
+   "fieldname": "request_item",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Request Item",
+   "options": "Item"
+  },
+  {
+   "fieldname": "quantity",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Quantity",
+   "precision": "0"
+  },
+  {
+   "fieldname": "add",
+   "fieldtype": "Button",
+   "label": "Add"
+  },
+  {
+   "fieldname": "section_break_pkedc",
+   "fieldtype": "Section Break"
+  },
+  {
+   "depends_on": "eval:doc.cost_type && doc.project_type==\"PLAN STARTUP\"",
+   "fieldname": "plan_startup_details",
+   "fieldtype": "Table",
+   "label": "Plan Startup Details",
+   "options": "Direct Cost Detail"
+  },
+  {
+   "fieldname": "section_break_zywpk",
+   "fieldtype": "Section Break"
+  },
+  {
+   "depends_on": "eval:doc.project_type=='PROJECT ACE' && doc.cost_type=='DC' && doc.boq_no && doc.working_type",
+   "fieldname": "direct_cost_details",
+   "fieldtype": "Table",
+   "label": "Direct Cost Details",
+   "options": "Revise Budget Sales Detail"
+  },
+  {
+   "fieldname": "section_break_k1g1h",
+   "fieldtype": "Section Break"
+  },
+  {
+   "depends_on": "eval:doc.project_type=='PROJECT ACE' && doc.cost_type=='IDC'",
+   "fieldname": "indirect_cost_details",
+   "fieldtype": "Table",
+   "label": "Indirect Cost Details",
+   "options": "Indirect Cost"
+  },
+  {
+   "fieldname": "column_break_vkmcn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.project_name && doc.project_code && (doc.request_creation_type!=\"Asset Request\" && doc.request_creation_type)",
+   "fieldname": "project_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Project Type",
+   "options": "\nPROJECT ACE\nPLAN STARTUP"
+  },
+  {
+   "fieldname": "tab_break_5ymlm",
+   "fieldtype": "Tab Break",
+   "label": "Details"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "items",
+   "fieldtype": "Table",
+   "label": "Items",
+   "options": "Request Creation Item"
+  },
+  {
+   "depends_on": "eval:doc.project_code && doc.project_name",
+   "fieldname": "request_creation_type",
+   "fieldtype": "Select",
+   "label": "Request Creation Type",
+   "options": "\nPurchase Request\nService Request\nAsset Request",
+   "reqd": 1
+  },
+  {
+   "depends_on": "eval:doc.plan_startup_details || doc.direct_cost_details || doc.indirect_cost_details",
+   "fieldname": "child_table_section_section",
+   "fieldtype": "Section Break",
+   "label": "Item Details"
+  },
+  {
+   "fieldname": "rate",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Rate"
+  },
+  {
+   "fieldname": "column_break_jojgb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "request_item.stock_uom",
+   "fieldname": "uom",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "UOM",
+   "options": "UOM",
+   "read_only": 1
+  },
+  {
+   "fieldname": "last_purchase_rate",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Last Rate",
+   "read_only": 1
+  },
+  {
+   "fieldname": "budget_amount",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Budget Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "utilized_amount",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Utilized Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "balance_amount",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Balance Amount",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.request_item",
+   "fieldname": "hsnsac_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "HSN/SAC Code",
+   "read_only": 1
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Amount",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.project_code && doc.project_name",
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "depends_on": "eval:doc.request_item",
+   "fetch_from": "request_item.description",
+   "fieldname": "item_name",
+   "fieldtype": "Long Text",
+   "in_list_view": 1,
+   "label": "Item Name",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "depends_on": "eval:doc.request_creation_type == \"Purchase Request\"",
+   "fieldname": "is_direct_purchase",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Is Direct Purchase"
+  }
+ ],
+ "hide_toolbar": 1,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [
+  {
+   "link_doctype": "Material Request",
+   "link_fieldname": "custom_reference_id"
+  },
+  {
+   "link_doctype": "Request for Quotation",
+   "link_fieldname": "custom_reference_id"
+  },
+  {
+   "link_doctype": "Supplier Quotation",
+   "link_fieldname": "custom_reference_id"
+  },
+  {
+   "link_doctype": "Purchase Order",
+   "link_fieldname": "custom_reference_id"
+  },
+  {
+   "link_doctype": "Purchase Receipt",
+   "link_fieldname": "custom_reference_id"
+  },
+  {
+   "link_doctype": "Purchase Invoice",
+   "link_fieldname": "custom_reference_id"
+  },
+  {
+   "link_doctype": "Sales Order",
+   "link_fieldname": "custom_reference_id"
+  },
+  {
+   "link_doctype": "Sales Invoice",
+   "link_fieldname": "custom_reference_id"
+  },
+  {
+   "link_doctype": "Quotation",
+   "link_fieldname": "custom_reference_id"
+  }
+ ],
+ "modified": "2025-06-14 12:32:35.050227",
+ "modified_by": "Administrator",
+ "module": "Ect Infra Customizations",
+ "name": "Request Creation",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1,
+ "track_seen": 1,
+ "track_views": 1
+}

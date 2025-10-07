@@ -1,0 +1,60 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:working_type_ace",
+ "creation": "2024-02-29 18:47:21.490209",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "working_type_ace",
+  "types",
+  "is_maintain_stock"
+ ],
+ "fields": [
+  {
+   "fieldname": "working_type_ace",
+   "fieldtype": "Data",
+   "label": "Working Type ACE",
+   "unique": 1
+  },
+  {
+   "fieldname": "types",
+   "fieldtype": "Table MultiSelect",
+   "label": "Types",
+   "options": "Working Type ACE Detail"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_maintain_stock",
+   "fieldtype": "Check",
+   "label": "Is Maintain Stock"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-05-10 15:35:59.276052",
+ "modified_by": "Administrator",
+ "module": "Ect Infra Customizations",
+ "name": "Working Type ACE",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

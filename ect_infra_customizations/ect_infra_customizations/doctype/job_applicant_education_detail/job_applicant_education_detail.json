@@ -1,0 +1,87 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-04-26 17:20:31.860610",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "category",
+  "name_of_the_degree",
+  "specialization",
+  "year_of_passing",
+  "column_break_uni4c",
+  "name_of_the_college",
+  "name_of_the_university",
+  "_of_marksgrades_obtained",
+  "class_obtained"
+ ],
+ "fields": [
+  {
+   "fieldname": "category",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Category",
+   "options": "\nSSLC\nHSC\nITI/DIP/UG\nPG\nPhd"
+  },
+  {
+   "fieldname": "name_of_the_degree",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Name Of The Degree"
+  },
+  {
+   "fieldname": "specialization",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Specialization"
+  },
+  {
+   "fieldname": "year_of_passing",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Year Of Passing"
+  },
+  {
+   "fieldname": "name_of_the_college",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Name Of The College"
+  },
+  {
+   "fieldname": "name_of_the_university",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Name Of The University"
+  },
+  {
+   "fieldname": "_of_marksgrades_obtained",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "% Of Marks/Grades Obtained"
+  },
+  {
+   "fieldname": "class_obtained",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Class Obtained"
+  },
+  {
+   "fieldname": "column_break_uni4c",
+   "fieldtype": "Column Break"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-04-26 18:57:11.692107",
+ "modified_by": "Administrator",
+ "module": "Ect Infra Customizations",
+ "name": "Job Applicant Education Detail",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

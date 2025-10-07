@@ -1,0 +1,45 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-07-30 13:04:17.535724",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "descriptions",
+  "remarks",
+  "per"
+ ],
+ "fields": [
+  {
+   "fieldname": "descriptions",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Descriptions"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "per",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "%"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-07-30 13:10:56.007709",
+ "modified_by": "Administrator",
+ "module": "Ect Infra Customizations",
+ "name": "Stage Payment Detail",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

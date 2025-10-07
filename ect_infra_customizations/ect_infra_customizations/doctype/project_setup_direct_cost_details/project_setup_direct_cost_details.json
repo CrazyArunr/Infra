@@ -1,0 +1,329 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-02-29 16:07:03.826873",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "item",
+  "boq_type",
+  "boq_name",
+  "boq_no",
+  "cost_family_codename",
+  "items",
+  "short_specification",
+  "column_break_uzfyk",
+  "unit",
+  "quantity",
+  "sales_rate",
+  "amount",
+  "gst",
+  "gst_rate",
+  "net_amount",
+  "cost_package_type",
+  "project_setup_detail",
+  "cost_package_codes",
+  "quantitys",
+  "sales_rate_basic",
+  "comment",
+  "column_break_lwb2q",
+  "cost_group_codes",
+  "budget_units",
+  "budgeting_to",
+  "budget_amount",
+  "cost_package_section",
+  "cost_type",
+  "working_type",
+  "working_category",
+  "work_name_main",
+  "cost_package_code",
+  "cost_type_code",
+  "working_type_code",
+  "working_category_code",
+  "work_name_main_code",
+  "column_break_tfoql",
+  "work_sub_category",
+  "work_sub_category_ii",
+  "work_sub_category_iii",
+  "units",
+  "cost_group_code"
+ ],
+ "fields": [
+  {
+   "fieldname": "cost_family_codename",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Cost Family Code/Name",
+   "options": "Cost Family Division"
+  },
+  {
+   "fieldname": "items",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Items"
+  },
+  {
+   "fieldname": "short_specification",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Short Specification"
+  },
+  {
+   "fieldname": "unit",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Unit(short form)"
+  },
+  {
+   "fieldname": "column_break_uzfyk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "quantity",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Quantity"
+  },
+  {
+   "fieldname": "sales_rate",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Sales Rate(Basic)"
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Sales Amount(Basic)"
+  },
+  {
+   "fieldname": "gst",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "GST%"
+  },
+  {
+   "fieldname": "gst_rate",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "GST Rate"
+  },
+  {
+   "fieldname": "net_amount",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Net Amount"
+  },
+  {
+   "fieldname": "boq_name",
+   "fieldtype": "Text",
+   "in_list_view": 1,
+   "label": "BOQ Name"
+  },
+  {
+   "fieldname": "cost_package_code",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Cost Package",
+   "options": "Cost Package"
+  },
+  {
+   "fieldname": "cost_group_code",
+   "fieldtype": "Link",
+   "label": "Cost Group",
+   "options": "Cost Group"
+  },
+  {
+   "fieldname": "budgeting_to",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Budgeting To",
+   "options": "Working Type ACE"
+  },
+  {
+   "fieldname": "budget_amount",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Budget Amount"
+  },
+  {
+   "fetch_from": "cost_package_codes.working_type",
+   "fieldname": "cost_package_type",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Cost Package Type"
+  },
+  {
+   "fieldname": "boq_type",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "BOQ Type"
+  },
+  {
+   "fieldname": "cost_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Cost Type",
+   "options": "Cost Type"
+  },
+  {
+   "fieldname": "working_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Working Type",
+   "options": "Working Type"
+  },
+  {
+   "fieldname": "working_category",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Working Category",
+   "options": "Work Category"
+  },
+  {
+   "fieldname": "work_name_main",
+   "fieldtype": "Link",
+   "label": "Work Name Main",
+   "options": "Work Name Main"
+  },
+  {
+   "fetch_from": "cost_type.cost_type_code",
+   "fieldname": "cost_type_code",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "in_list_view": 1,
+   "label": "Cost Type Code"
+  },
+  {
+   "fetch_from": "working_type.working_type_code",
+   "fieldname": "working_type_code",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Working Type Code"
+  },
+  {
+   "fetch_from": "working_category.work_category_code",
+   "fieldname": "working_category_code",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Working Category Code"
+  },
+  {
+   "fetch_from": "work_name_main.code_alphabetic",
+   "fieldname": "work_name_main_code",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Work Name main Code"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "cost_package_section",
+   "fieldtype": "Section Break",
+   "label": "Search Cost Package & Cost Group Codes"
+  },
+  {
+   "fieldname": "column_break_tfoql",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "work_sub_category",
+   "fieldtype": "Link",
+   "label": "Work Sub Category",
+   "options": "Work Sub Category I"
+  },
+  {
+   "fieldname": "work_sub_category_ii",
+   "fieldtype": "Link",
+   "label": "Work Sub Category II",
+   "options": "Work Sub Category II"
+  },
+  {
+   "fieldname": "work_sub_category_iii",
+   "fieldtype": "Link",
+   "label": "Work Sub Category III",
+   "options": "Work Sub Category III"
+  },
+  {
+   "fieldname": "units",
+   "fieldtype": "Link",
+   "label": "Unit Group",
+   "options": "UOM"
+  },
+  {
+   "fieldname": "cost_package_codes",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Cost Package Code",
+   "options": "Cost Package"
+  },
+  {
+   "fieldname": "cost_group_codes",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Cost Group Code",
+   "options": "Cost Group"
+  },
+  {
+   "fieldname": "quantitys",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Budget Quantity"
+  },
+  {
+   "fieldname": "sales_rate_basic",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Budget Rate (Basic)"
+  },
+  {
+   "fieldname": "project_setup_detail",
+   "fieldtype": "Section Break",
+   "label": "Project Setup Detail"
+  },
+  {
+   "fieldname": "column_break_lwb2q",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "cost_group_codes.unit_short_form",
+   "fieldname": "budget_units",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Budget Unit"
+  },
+  {
+   "fieldname": "comment",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Comment",
+   "permlevel": 1
+  },
+  {
+   "fieldname": "item",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Item",
+   "options": "Item"
+  },
+  {
+   "fieldname": "boq_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "BOQ No"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-06-19 15:35:42.883696",
+ "modified_by": "Administrator",
+ "module": "Ect Infra Customizations",
+ "name": "Project Setup Direct Cost Details",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

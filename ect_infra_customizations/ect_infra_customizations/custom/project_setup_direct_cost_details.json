@@ -1,0 +1,32 @@
+{
+ "custom_fields": [],
+ "custom_perms": [],
+ "doctype": "Project Setup Direct Cost Details",
+ "links": [],
+ "property_setters": [
+  {
+   "_assign": null,
+   "_comments": null,
+   "_liked_by": null,
+   "_user_tags": null,
+   "creation": "2025-06-19 15:35:08.445859",
+   "default_value": null,
+   "doc_type": "Project Setup Direct Cost Details",
+   "docstatus": 0,
+   "doctype_or_field": "DocField",
+   "field_name": "boq_name",
+   "idx": 0,
+   "is_system_generated": 0,
+   "modified": "2025-06-19 15:35:08.445859",
+   "modified_by": "Administrator",
+   "module": null,
+   "name": "Project Setup Direct Cost Details-boq_name-fieldtype",
+   "owner": "Administrator",
+   "property": "fieldtype",
+   "property_type": "Select",
+   "row_name": null,
+   "value": "Text"
+  }
+ ],
+ "sync_on_migrate": 1
+}
