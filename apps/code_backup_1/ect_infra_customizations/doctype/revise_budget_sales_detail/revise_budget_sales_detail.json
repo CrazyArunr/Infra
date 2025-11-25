@@ -1,0 +1,201 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-03-13 11:55:44.777103",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "boq_no",
+  "boq_type",
+  "boq_name",
+  "boq_short_item",
+  "column_break_f26ae",
+  "cost_family_code",
+  "cost_package_code",
+  "cost_group_code",
+  "working_type",
+  "unit",
+  "ace_detail_section",
+  "ace_quantity",
+  "column_break_cupnu",
+  "ace_rate",
+  "column_break_gxruz",
+  "ace_amount",
+  "original_estimate_for_revised_section",
+  "amendment_qty",
+  "original_estimate_for_revised_quantity",
+  "total",
+  "column_break_gfiji",
+  "original_estimate_for_revised_rate",
+  "comment",
+  "po_details_section",
+  "utilized_quantity",
+  "column_break_noaaw",
+  "utilized_amount",
+  "balance_amount"
+ ],
+ "fields": [
+  {
+   "fieldname": "boq_no",
+   "fieldtype": "Data",
+   "label": "BOQ No"
+  },
+  {
+   "fieldname": "boq_type",
+   "fieldtype": "Data",
+   "label": "BOQ Type"
+  },
+  {
+   "fieldname": "boq_name",
+   "fieldtype": "Data",
+   "label": "BOQ Name"
+  },
+  {
+   "fieldname": "boq_short_item",
+   "fieldtype": "Data",
+   "label": "BOQ Short Item"
+  },
+  {
+   "fieldname": "column_break_f26ae",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cost_family_code",
+   "fieldtype": "Link",
+   "label": "Cost Family Code",
+   "options": "Cost Family Division"
+  },
+  {
+   "fieldname": "cost_package_code",
+   "fieldtype": "Link",
+   "label": "Cost Package Code",
+   "options": "Cost Package"
+  },
+  {
+   "fieldname": "cost_group_code",
+   "fieldtype": "Link",
+   "label": "Cost Group Code",
+   "options": "Cost Group"
+  },
+  {
+   "fieldname": "working_type",
+   "fieldtype": "Link",
+   "label": "Working Type",
+   "options": "Working Type ACE"
+  },
+  {
+   "fieldname": "unit",
+   "fieldtype": "Data",
+   "label": "Unit"
+  },
+  {
+   "fieldname": "ace_detail_section",
+   "fieldtype": "Section Break",
+   "label": "ACE Detail"
+  },
+  {
+   "fieldname": "ace_quantity",
+   "fieldtype": "Int",
+   "label": "ACE Quantity"
+  },
+  {
+   "fieldname": "ace_rate",
+   "fieldtype": "Currency",
+   "label": "ACE Rate"
+  },
+  {
+   "fieldname": "column_break_gxruz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ace_amount",
+   "fieldtype": "Currency",
+   "label": "ACE Amount"
+  },
+  {
+   "fieldname": "original_estimate_for_revised_section",
+   "fieldtype": "Section Break",
+   "label": "Original Estimate For Revised"
+  },
+  {
+   "fieldname": "original_estimate_for_revised_quantity",
+   "fieldtype": "Int",
+   "label": "Original Estimate For Revised Quantity "
+  },
+  {
+   "fieldname": "original_estimate_for_revised_rate",
+   "fieldtype": "Currency",
+   "label": "Original Estimate For Revised Rate"
+  },
+  {
+   "fieldname": "column_break_gfiji",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "amendment_qty",
+   "fieldtype": "Int",
+   "label": "Amendment Qty"
+  },
+  {
+   "fieldname": "total",
+   "fieldtype": "Currency",
+   "label": "Total"
+  },
+  {
+   "fieldname": "column_break_cupnu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "comment",
+   "fieldtype": "Data",
+   "label": "Comment"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "utilized_quantity",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Utilized Quantity",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "balance_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Balance Amount",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "utilized_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Utilized Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "po_details_section",
+   "fieldtype": "Section Break",
+   "label": "PO Details/SO Details"
+  },
+  {
+   "fieldname": "column_break_noaaw",
+   "fieldtype": "Column Break"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-06-19 16:33:13.186084",
+ "modified_by": "Administrator",
+ "module": "Ect Infra Customizations",
+ "name": "Revise Budget Sales Detail",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

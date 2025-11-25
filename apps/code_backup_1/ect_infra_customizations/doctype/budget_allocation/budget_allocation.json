@@ -1,0 +1,212 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:{company_letter}-{business_unit_short_form}-{MM}-{YYYY}-STBPS-{code}-{###}",
+ "creation": "2024-02-21 19:00:56.505061",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "direct_cost_detail_section",
+  "custom_project_code",
+  "column_break_fihur",
+  "project_name",
+  "section_break_sx6sg",
+  "plan_startup_detail_i",
+  "direct_cost_tab",
+  "direct_cost_detail",
+  "indirect_cost_tab",
+  "indirect_cost_detail_section",
+  "indirect_cost_detail",
+  "payment_cost_tab",
+  "payment_cost_detail_section",
+  "payment_cost_detail",
+  "staffing_tab",
+  "staffing_detail_section",
+  "staffing_detail",
+  "labour_tab",
+  "labour_detail_section",
+  "labour_detail",
+  "company_letter",
+  "business_unit_short_form",
+  "code",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "direct_cost_tab",
+   "fieldtype": "Tab Break",
+   "label": "Direct Cost"
+  },
+  {
+   "fieldname": "indirect_cost_tab",
+   "fieldtype": "Tab Break",
+   "label": "Indirect Cost"
+  },
+  {
+   "fieldname": "staffing_tab",
+   "fieldtype": "Tab Break",
+   "label": "Staffing"
+  },
+  {
+   "fieldname": "labour_tab",
+   "fieldtype": "Tab Break",
+   "label": "Labour"
+  },
+  {
+   "allow_bulk_edit": 1,
+   "fieldname": "plan_startup_detail_i",
+   "fieldtype": "Table",
+   "label": "Plan Startup Detail",
+   "options": "Plan Startup Detail"
+  },
+  {
+   "fieldname": "payment_cost_tab",
+   "fieldtype": "Tab Break",
+   "label": "Plant&Machinery"
+  },
+  {
+   "allow_bulk_edit": 1,
+   "fieldname": "direct_cost_detail",
+   "fieldtype": "Table",
+   "label": "Direct Cost Detail",
+   "options": "Direct Cost Detail"
+  },
+  {
+   "allow_bulk_edit": 1,
+   "fieldname": "indirect_cost_detail",
+   "fieldtype": "Table",
+   "label": "Indirect Cost Detail",
+   "options": "Direct Cost Detail"
+  },
+  {
+   "allow_bulk_edit": 1,
+   "fieldname": "payment_cost_detail",
+   "fieldtype": "Table",
+   "label": "Payment Cost Detail",
+   "options": "Direct Cost Detail"
+  },
+  {
+   "allow_bulk_edit": 1,
+   "fieldname": "staffing_detail",
+   "fieldtype": "Table",
+   "label": "Staffing Detail",
+   "options": "Staffing Detail"
+  },
+  {
+   "allow_bulk_edit": 1,
+   "fieldname": "labour_detail",
+   "fieldtype": "Table",
+   "label": "Labour Detail",
+   "options": "Labour Detail"
+  },
+  {
+   "fieldname": "direct_cost_detail_section",
+   "fieldtype": "Tab Break",
+   "label": "Project Detail"
+  },
+  {
+   "fieldname": "indirect_cost_detail_section",
+   "fieldtype": "Section Break",
+   "label": " Indirect Cost Detail"
+  },
+  {
+   "fieldname": "payment_cost_detail_section",
+   "fieldtype": "Section Break",
+   "label": " Payment Cost Detail"
+  },
+  {
+   "fieldname": "staffing_detail_section",
+   "fieldtype": "Section Break",
+   "label": " Staffing Detail"
+  },
+  {
+   "fieldname": "labour_detail_section",
+   "fieldtype": "Section Break",
+   "label": "Labour Detail"
+  },
+  {
+   "fetch_from": "custom_project_code.custom_business_unit_short_form",
+   "fieldname": "business_unit_short_form",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Business Unit Short Form"
+  },
+  {
+   "fetch_from": "custom_project_code.custom_company_letter",
+   "fieldname": "company_letter",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Company Letter"
+  },
+  {
+   "fetch_from": "custom_project_code.custom_code",
+   "fieldname": "code",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Code"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Budget Allocation",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fetch_from": "custom_project_code.project_name",
+   "fieldname": "project_name",
+   "fieldtype": "Data",
+   "label": "Project Name"
+  },
+  {
+   "fieldname": "column_break_fihur",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_sx6sg",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "custom_project_code",
+   "fieldtype": "Link",
+   "label": "Project Code",
+   "no_copy": 1,
+   "options": "Project",
+   "set_only_once": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-06-19 16:01:16.209042",
+ "modified_by": "Administrator",
+ "module": "Ect Infra Customizations",
+ "name": "Budget Allocation",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1,
+ "track_seen": 1,
+ "track_views": 1
+}

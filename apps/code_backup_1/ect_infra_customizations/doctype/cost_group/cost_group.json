@@ -1,0 +1,212 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "field:cost_group_code",
+ "creation": "2024-02-08 18:44:13.176170",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "work_sub_category",
+  "sub_category_code_i",
+  "work_sub_category_ii",
+  "work_sub_category_code_ii",
+  "work_sub_category_iii",
+  "unit",
+  "unit_code",
+  "unit_short_form",
+  "column_break_obpmc",
+  "working__category_i_list",
+  "working_category_ii_list",
+  "working_category_iii_list",
+  "working_sub_category_default",
+  "working_sub_category_default_ii",
+  "working_sub_category_default_iii",
+  "cost_type",
+  "cost_group_name",
+  "cost_group_code",
+  "final_output",
+  "amended_from",
+  "cost_family_request_no"
+ ],
+ "fields": [
+  {
+   "depends_on": "eval:doc.work_sub_category;",
+   "fieldname": "work_sub_category_ii",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Work Sub Category II",
+   "options": "Work Sub Category II",
+   "reqd": 1
+  },
+  {
+   "depends_on": "eval:doc.work_sub_category_ii;",
+   "fieldname": "work_sub_category_iii",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": " Work Sub Category III",
+   "options": "Work Sub Category III",
+   "reqd": 1
+  },
+  {
+   "depends_on": "eval:doc.work_sub_category_iii;",
+   "fieldname": "unit",
+   "fieldtype": "Link",
+   "label": "Unit ",
+   "options": "UOM"
+  },
+  {
+   "fieldname": "column_break_obpmc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "working__category_i_list",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": " Working  Category I List"
+  },
+  {
+   "fieldname": "working_category_ii_list",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Working Category II List"
+  },
+  {
+   "fieldname": "working_category_iii_list",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Working Category III List"
+  },
+  {
+   "fetch_from": "unit.unit_code",
+   "fieldname": "unit_code",
+   "fieldtype": "Data",
+   "label": "Unit Code",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fetch_from": "work_sub_category.work_sub_category",
+   "fieldname": "working_sub_category_default",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "in_list_view": 1,
+   "label": "working sub category default I"
+  },
+  {
+   "fetch_from": "work_sub_category_ii.work_sub_category2",
+   "fieldname": "working_sub_category_default_ii",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "in_list_view": 1,
+   "label": "working sub category default II"
+  },
+  {
+   "fetch_from": "work_sub_category_iii.work_sub_category_iii",
+   "fieldname": "working_sub_category_default_iii",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "working sub category default III"
+  },
+  {
+   "fieldname": "cost_group_code",
+   "fieldtype": "Data",
+   "label": "Cost Group Code",
+   "read_only": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Cost Group",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "cost_group_name",
+   "fieldtype": "Data",
+   "label": "Cost Group Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "final_output",
+   "fieldtype": "Small Text",
+   "label": "Final Output",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cost_family_request_no",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Cost Family Request No"
+  },
+  {
+   "fetch_from": "unit.unit_short_form",
+   "fieldname": "unit_short_form",
+   "fieldtype": "Data",
+   "label": "Unit Short Form",
+   "read_only": 1
+  },
+  {
+   "fieldname": "work_sub_category",
+   "fieldtype": "Link",
+   "label": "Work Sub Category",
+   "options": "Work Sub Category I",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "work_sub_category.name1",
+   "fieldname": "sub_category_code_i",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "sub category code I"
+  },
+  {
+   "fetch_from": "work_sub_category_ii.name1",
+   "fieldname": "work_sub_category_code_ii",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Work Sub Category code II"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "cost_type",
+   "fieldtype": "Select",
+   "label": "Type",
+   "options": "\nDirect\nIndirect"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2024-06-29 14:10:22.314921",
+ "modified_by": "Administrator",
+ "module": "Ect Infra Customizations",
+ "name": "Cost Group",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "final_output"
+}

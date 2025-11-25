@@ -1,0 +1,376 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "naming_series:",
+ "creation": "2024-02-20 14:28:11.393736",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "material_group",
+  "material_category",
+  "material_group_category_class",
+  "asset_category",
+  "asset_naming_series",
+  "class_01_des",
+  "class_01",
+  "gst_hsn_code",
+  "class02_des",
+  "class02",
+  "class_03_des",
+  "class03",
+  "class04_des",
+  "class_04",
+  "class05_des",
+  "class_05",
+  "class06_des",
+  "class_06",
+  "class_07_unit",
+  "unit_short_form",
+  "additional_remarks",
+  "column_break_s7ykm",
+  "material_status",
+  "from_price",
+  "last_price",
+  "currency_unit",
+  "material_name",
+  "material_code_generate",
+  "final_output",
+  "section_break_ddhyg",
+  "amended_from",
+  "section_break_ybsvi",
+  "material_category_description",
+  "material_group_description",
+  "class_i_des",
+  "class_ii_des",
+  "class_01_code",
+  "class_iii_des",
+  "classv_des",
+  "classvi_des",
+  "class4des"
+ ],
+ "fields": [
+  {
+   "fieldname": "material_group",
+   "fieldtype": "Link",
+   "label": "Material Category",
+   "options": "Material Category",
+   "reqd": 1
+  },
+  {
+   "depends_on": "eval:doc.material_group;",
+   "fieldname": "material_category",
+   "fieldtype": "Link",
+   "label": "Material Group",
+   "options": "Material Group Category",
+   "reqd": 1
+  },
+  {
+   "depends_on": "eval:doc.class_03_des;",
+   "fieldname": "class_07_unit",
+   "fieldtype": "Link",
+   "label": "Class 07 Unit",
+   "options": "UOM"
+  },
+  {
+   "depends_on": "eval:doc.class_03_des;",
+   "fieldname": "additional_remarks",
+   "fieldtype": "Small Text",
+   "label": "Additional Remarks"
+  },
+  {
+   "fieldname": "column_break_s7ykm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_ddhyg",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Name"
+  },
+  {
+   "fetch_from": "class_01_des.material_class",
+   "fieldname": "class_01_code",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Class 01 Code"
+  },
+  {
+   "fieldname": "material_name",
+   "fieldtype": "Small Text",
+   "label": "Material Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Material Code Creation",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "material_status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Material Status",
+   "options": "\nActive\nInactive"
+  },
+  {
+   "allow_on_submit": 1,
+   "depends_on": "eval:doc.material_status;",
+   "fieldname": "from_price",
+   "fieldtype": "Currency",
+   "label": "From Price"
+  },
+  {
+   "allow_on_submit": 1,
+   "depends_on": "eval:doc.from_price;",
+   "fieldname": "last_price",
+   "fieldtype": "Currency",
+   "label": "Last Price"
+  },
+  {
+   "fieldname": "section_break_ybsvi",
+   "fieldtype": "Section Break",
+   "hidden": 1
+  },
+  {
+   "fetch_from": "material_group.category_description",
+   "fieldname": "material_category_description",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Material Category Description"
+  },
+  {
+   "fetch_from": "material_category.category_description",
+   "fieldname": "material_group_description",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Material Group Description"
+  },
+  {
+   "fetch_from": "class_01_des.class01_des",
+   "fieldname": "class_i_des",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Class I Des"
+  },
+  {
+   "depends_on": "eval:doc.class_07_unit;",
+   "fetch_from": "class_07_unit.custom_unit_short_form",
+   "fieldname": "unit_short_form",
+   "fieldtype": "Data",
+   "label": "Unit Short Form"
+  },
+  {
+   "depends_on": "eval:doc.material_status;",
+   "fieldname": "currency_unit",
+   "fieldtype": "Link",
+   "label": "Currency Unit",
+   "options": "Currency"
+  },
+  {
+   "fieldname": "final_output",
+   "fieldtype": "Small Text",
+   "label": "Final Output",
+   "read_only": 1
+  },
+  {
+   "fieldname": "material_code_generate",
+   "fieldtype": "Data",
+   "label": "Material Code Generate",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "material_category.material_class_code",
+   "fieldname": "material_group_category_class",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Material Group Category Class "
+  },
+  {
+   "depends_on": "eval:doc.material_group_category_class == \"1\"",
+   "fieldname": "asset_category",
+   "fieldtype": "Link",
+   "label": "Asset Category",
+   "mandatory_depends_on": "eval:doc.material_group_category_class == \"1\"",
+   "options": "Asset Category"
+  },
+  {
+   "default": "ACC-ASS-.YYYY.-",
+   "fieldname": "asset_naming_series",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Asset Naming Series"
+  },
+  {
+   "depends_on": "eval:doc.class_01_des;",
+   "fieldname": "gst_hsn_code",
+   "fieldtype": "Link",
+   "label": "GST HSN Code",
+   "options": "GST HSN Code",
+   "reqd": 1
+  },
+  {
+   "depends_on": "eval:doc.material_category;",
+   "fieldname": "class_01_des",
+   "fieldtype": "Link",
+   "label": "Class 01 Des",
+   "options": "Material Class I",
+   "reqd": 1
+  },
+  {
+   "depends_on": "eval:doc.material_category;",
+   "fetch_from": "class_01_des.material_class",
+   "fieldname": "class_01",
+   "fieldtype": "Data",
+   "label": "Class 01"
+  },
+  {
+   "depends_on": "eval:doc.class02_des;",
+   "fieldname": "class_03_des",
+   "fieldtype": "Link",
+   "label": "Class 03 Des",
+   "options": "Material Class III",
+   "reqd": 1
+  },
+  {
+   "depends_on": "eval:doc.class02_des;",
+   "fetch_from": "class_03_des.material_class",
+   "fieldname": "class03",
+   "fieldtype": "Data",
+   "label": "Class03"
+  },
+  {
+   "fetch_from": "class_03_des.class03_des",
+   "fieldname": "class_iii_des",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Class III Des"
+  },
+  {
+   "depends_on": "eval:doc.class_01_des;",
+   "fieldname": "class02_des",
+   "fieldtype": "Link",
+   "label": "Class02 Des",
+   "options": "Material Class II",
+   "reqd": 1
+  },
+  {
+   "depends_on": "eval:doc.class_01_des;",
+   "fetch_from": "class02_des.material_class",
+   "fieldname": "class02",
+   "fieldtype": "Data",
+   "label": "Class02"
+  },
+  {
+   "depends_on": "eval:doc.class04_des;",
+   "fieldname": "class05_des",
+   "fieldtype": "Link",
+   "label": "Class05 Des",
+   "options": "Material Class V"
+  },
+  {
+   "depends_on": "eval:doc.class04_des;",
+   "fetch_from": "class05_des.material_class",
+   "fieldname": "class_05",
+   "fieldtype": "Data",
+   "label": "Class 05"
+  },
+  {
+   "fetch_from": "class05_des.class05_des",
+   "fieldname": "classv_des",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Classv Des"
+  },
+  {
+   "depends_on": "eval:doc.class05_des;",
+   "fieldname": "class06_des",
+   "fieldtype": "Link",
+   "label": "Class06 Des",
+   "options": "Material Class VI"
+  },
+  {
+   "depends_on": "eval:doc.class05_des;",
+   "fetch_from": "class06_des.material_class",
+   "fieldname": "class_06",
+   "fieldtype": "Data",
+   "label": "Class 06"
+  },
+  {
+   "fetch_from": "class06_des.class06_des",
+   "fieldname": "classvi_des",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "classvi Des"
+  },
+  {
+   "depends_on": "eval:doc.class_03_des;",
+   "fieldname": "class04_des",
+   "fieldtype": "Link",
+   "label": "Class04 Des",
+   "options": "Material Class IV"
+  },
+  {
+   "depends_on": "eval:doc.class_03_des;",
+   "fetch_from": "class04_des.material_class",
+   "fieldname": "class_04",
+   "fieldtype": "Data",
+   "label": "Class 04"
+  },
+  {
+   "fetch_from": "class04_des.class04_des",
+   "fieldname": "class4des",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "class4des"
+  },
+  {
+   "fetch_from": "class02_des.class02_des",
+   "fieldname": "class_ii_des",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Classii Des"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2024-12-13 13:26:07.424435",
+ "modified_by": "Administrator",
+ "module": "Ect Infra Customizations",
+ "name": "Material Code Creation",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "final_output"
+}

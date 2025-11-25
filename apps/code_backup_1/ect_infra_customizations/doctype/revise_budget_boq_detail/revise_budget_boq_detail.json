@@ -1,0 +1,186 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-04-08 19:58:48.107862",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "boq_type",
+  "boq_name",
+  "cost_family_codename",
+  "boq_no",
+  "items",
+  "short_specification",
+  "units",
+  "quantityi",
+  "sales_ratei",
+  "column_break_uzfyk",
+  "sales_amount_basic_i",
+  "gsti",
+  "gst_ratei",
+  "net_amounti",
+  "amendment_qty",
+  "total_quantity",
+  "sales_ratei_basic",
+  "sales_amounti_basic",
+  "gstii",
+  "gstii_rate",
+  "total_value",
+  "attachments_tab",
+  "attach_file_1",
+  "attach_file_2",
+  "attach_file_3"
+ ],
+ "fields": [
+  {
+   "fieldname": "boq_type",
+   "fieldtype": "Data",
+   "label": "BOQ Type"
+  },
+  {
+   "fieldname": "boq_name",
+   "fieldtype": "Data",
+   "label": "BOQ Name"
+  },
+  {
+   "fieldname": "cost_family_codename",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Cost Family Code/Name",
+   "options": "Cost Family Division",
+   "reqd": 1
+  },
+  {
+   "fieldname": "boq_no",
+   "fieldtype": "Data",
+   "label": "BOQ No"
+  },
+  {
+   "fieldname": "items",
+   "fieldtype": "Small Text",
+   "label": "Items"
+  },
+  {
+   "fieldname": "short_specification",
+   "fieldtype": "Data",
+   "label": "Short Specification"
+  },
+  {
+   "fieldname": "units",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Unit(short form)",
+   "reqd": 1
+  },
+  {
+   "fieldname": "quantityi",
+   "fieldtype": "Int",
+   "label": "Quantity"
+  },
+  {
+   "fieldname": "sales_ratei",
+   "fieldtype": "Currency",
+   "label": "Sales Rate"
+  },
+  {
+   "fieldname": "sales_amount_basic_i",
+   "fieldtype": "Currency",
+   "label": "Sales Amount (Basic)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_uzfyk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "gsti",
+   "fieldtype": "Float",
+   "label": "GST%"
+  },
+  {
+   "fieldname": "gst_ratei",
+   "fieldtype": "Currency",
+   "label": "GST Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "net_amounti",
+   "fieldtype": "Currency",
+   "label": "Net Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "amendment_qty",
+   "fieldtype": "Int",
+   "label": "Amendment Qty"
+  },
+  {
+   "fieldname": "total_quantity",
+   "fieldtype": "Int",
+   "label": "Total Quantity"
+  },
+  {
+   "fieldname": "sales_ratei_basic",
+   "fieldtype": "Currency",
+   "label": "Sales Rate (Basic)"
+  },
+  {
+   "fieldname": "sales_amounti_basic",
+   "fieldtype": "Currency",
+   "label": "Sales Amount (Basic)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "gstii",
+   "fieldtype": "Int",
+   "label": "GST"
+  },
+  {
+   "fieldname": "gstii_rate",
+   "fieldtype": "Currency",
+   "label": "GST Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_value",
+   "fieldtype": "Currency",
+   "label": "Total Value",
+   "read_only": 1
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "attachments_tab",
+   "fieldtype": "Section Break",
+   "label": "Attachments"
+  },
+  {
+   "fieldname": "attach_file_1",
+   "fieldtype": "Attach",
+   "label": "Attach File 1"
+  },
+  {
+   "fieldname": "attach_file_2",
+   "fieldtype": "Attach",
+   "label": "Attach File 2"
+  },
+  {
+   "fieldname": "attach_file_3",
+   "fieldtype": "Attach",
+   "label": "Attach File 3"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-09-03 17:27:05.373221",
+ "modified_by": "Administrator",
+ "module": "Ect Infra Customizations",
+ "name": "Revise Budget Boq Detail",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

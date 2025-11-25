@@ -1,0 +1,60 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "format:{work_sub_category_ii}-{W}{###}",
+ "creation": "2024-02-13 20:09:48.519135",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "work_sub_category_ii",
+  "column_break_qt4i5",
+  "work_sub_category_iii"
+ ],
+ "fields": [
+  {
+   "fieldname": "work_sub_category_iii",
+   "fieldtype": "Data",
+   "label": "Work Sub Category III"
+  },
+  {
+   "fieldname": "work_sub_category_ii",
+   "fieldtype": "Link",
+   "label": "Work Sub Category II",
+   "options": "Work Sub Category II"
+  },
+  {
+   "fieldname": "column_break_qt4i5",
+   "fieldtype": "Column Break"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-02-22 17:35:23.336908",
+ "modified_by": "Administrator",
+ "module": "Ect Infra Customizations",
+ "name": "Work Sub Category III",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "work_sub_category_iii"
+}

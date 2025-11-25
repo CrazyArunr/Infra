@@ -1,0 +1,99 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:{contract_no}-{####}",
+ "creation": "2023-12-27 18:31:36.440839",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "contract_deatil_section",
+  "contract_no",
+  "contract_currency",
+  "contract_value",
+  "currancy_unit",
+  "column_break_wskha",
+  "contract_date",
+  "contract_start_date",
+  "contract_end_date",
+  "contract_duration"
+ ],
+ "fields": [
+  {
+   "fieldname": "contract_currency",
+   "fieldtype": "Data",
+   "label": "Contract Currency"
+  },
+  {
+   "fieldname": "contract_value",
+   "fieldtype": "Data",
+   "label": "Contract value"
+  },
+  {
+   "fieldname": "currancy_unit",
+   "fieldtype": "Data",
+   "label": "Currancy Unit"
+  },
+  {
+   "fieldname": "contract_date",
+   "fieldtype": "Data",
+   "label": "Contract Date"
+  },
+  {
+   "fieldname": "contract_start_date",
+   "fieldtype": "Date",
+   "label": "Contract Start Date"
+  },
+  {
+   "fieldname": "contract_end_date",
+   "fieldtype": "Date",
+   "label": "Contract End Date"
+  },
+  {
+   "fieldname": "contract_duration",
+   "fieldtype": "Duration",
+   "label": "Contract Duration"
+  },
+  {
+   "fieldname": "contract_no",
+   "fieldtype": "Data",
+   "label": "Contract No",
+   "unique": 1
+  },
+  {
+   "fieldname": "column_break_wskha",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "contract_deatil_section",
+   "fieldtype": "Section Break",
+   "label": "Contract Deatil"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-01-02 14:35:50.253654",
+ "modified_by": "Administrator",
+ "module": "Ect Infra Customizations",
+ "name": "Contract Details",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

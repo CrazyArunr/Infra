@@ -1,0 +1,72 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-05-04 11:56:11.380732",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "gst_no",
+  "gst_state",
+  "cin",
+  "column_break_i3gge",
+  "vertical",
+  "msme_no",
+  "pan"
+ ],
+ "fields": [
+  {
+   "fieldname": "gst_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "GST No"
+  },
+  {
+   "fieldname": "gst_state",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "GST State"
+  },
+  {
+   "fieldname": "cin",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "CIN"
+  },
+  {
+   "fieldname": "column_break_i3gge",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "vertical",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Vertical"
+  },
+  {
+   "fieldname": "msme_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "MSME No"
+  },
+  {
+   "fieldname": "pan",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Pan"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-05-04 11:57:03.282508",
+ "modified_by": "Administrator",
+ "module": "Ect Infra Customizations",
+ "name": "Statutory Details Job",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

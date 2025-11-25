@@ -1,0 +1,68 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "naming_series:",
+ "creation": "2024-03-20 14:10:45.068699",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "material_class_i",
+  "class02_des",
+  "material_class",
+  "naming_series"
+ ],
+ "fields": [
+  {
+   "fieldname": "material_class_i",
+   "fieldtype": "Link",
+   "label": "Material Class I",
+   "options": "Material Class I"
+  },
+  {
+   "fieldname": "material_class",
+   "fieldtype": "Data",
+   "label": "Material Class"
+  },
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Name"
+  },
+  {
+   "fieldname": "class02_des",
+   "fieldtype": "Data",
+   "label": " Class02 Des"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-08-03 12:42:09.582257",
+ "modified_by": "Administrator",
+ "module": "Ect Infra Customizations",
+ "name": "Material Class II",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "search_fields": "material_class, material_class_i",
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "class02_des"
+}

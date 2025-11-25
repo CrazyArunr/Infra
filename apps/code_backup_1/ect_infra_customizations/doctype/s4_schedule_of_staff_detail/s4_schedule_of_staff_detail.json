@@ -1,0 +1,148 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-05-10 12:16:25.831091",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "category",
+  "ps_number",
+  "name1",
+  "avlreq",
+  "nos",
+  "discipline_code",
+  "designation",
+  "activity_code",
+  "column_break_wsw9l",
+  "cadre",
+  "requirement_from",
+  "requirement_to",
+  "reported_date",
+  "release_date",
+  "man_months",
+  "passport",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "ps_number",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "PS Number",
+   "options": "Employee"
+  },
+  {
+   "fetch_from": "ps_number.employee_name",
+   "fieldname": "name1",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Name"
+  },
+  {
+   "fieldname": "avlreq",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Avl/Req"
+  },
+  {
+   "fieldname": "nos",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Nos"
+  },
+  {
+   "fetch_from": "ps_number.custom_discipline_code",
+   "fieldname": "discipline_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Discipline Code"
+  },
+  {
+   "fetch_from": "ps_number.designation",
+   "fieldname": "designation",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Designation"
+  },
+  {
+   "fieldname": "activity_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Activity Code"
+  },
+  {
+   "fetch_from": "ps_number.grade",
+   "fieldname": "cadre",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Cadre"
+  },
+  {
+   "fieldname": "requirement_from",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Requirement From"
+  },
+  {
+   "fieldname": "requirement_to",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Requirement To"
+  },
+  {
+   "fieldname": "reported_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Reported Date"
+  },
+  {
+   "fieldname": "release_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Release Date"
+  },
+  {
+   "fieldname": "man_months",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Man Months"
+  },
+  {
+   "fieldname": "passport",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Passport",
+   "options": "YES\nNO"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "column_break_wsw9l",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "category",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Category",
+   "options": "Staff Category"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-07-19 16:59:59.643506",
+ "modified_by": "Administrator",
+ "module": "Ect Infra Customizations",
+ "name": "S4 Schedule Of Staff Detail",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

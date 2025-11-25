@@ -1,0 +1,107 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-10-30 12:25:56.793832",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "service_code",
+  "description",
+  "uom",
+  "nos",
+  "breadth",
+  "length",
+  "depth",
+  "column_break_yno5b",
+  "total_qty",
+  "cumulative_billed_qty",
+  "current_billed_qty",
+  "previous_billed_qty"
+ ],
+ "fields": [
+  {
+   "fieldname": "service_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Service Code"
+  },
+  {
+   "fieldname": "column_break_yno5b",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "uom",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Uom"
+  },
+  {
+   "fieldname": "nos",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Nos"
+  },
+  {
+   "fieldname": "length",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Length"
+  },
+  {
+   "fieldname": "depth",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Depth"
+  },
+  {
+   "fieldname": "total_qty",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Total Qty"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Long Text",
+   "in_list_view": 1,
+   "label": "Description"
+  },
+  {
+   "fieldname": "cumulative_billed_qty",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Cumulative Billed Qty"
+  },
+  {
+   "fieldname": "current_billed_qty",
+   "fieldtype": "Int",
+   "label": "Current Billed Qty"
+  },
+  {
+   "fieldname": "previous_billed_qty",
+   "fieldtype": "Int",
+   "label": "Previous Billed Qty"
+  },
+  {
+   "fieldname": "breadth",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Breadth"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-11-07 17:13:58.273717",
+ "modified_by": "Administrator",
+ "module": "Ect Infra Customizations",
+ "name": "PI",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

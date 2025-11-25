@@ -1,0 +1,131 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-05-28 17:46:59.768036",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "boq_no",
+  "boq_short_name",
+  "cost_family_code",
+  "cost_package_code",
+  "cost_group_code",
+  "service_code",
+  "column_break_yno5b",
+  "descriptions",
+  "uom",
+  "quantity",
+  "nos",
+  "length",
+  "breath",
+  "depth",
+  "total_qty"
+ ],
+ "fields": [
+  {
+   "fieldname": "boq_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "BOQ No"
+  },
+  {
+   "fieldname": "boq_short_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "BOQ Short Name"
+  },
+  {
+   "fieldname": "cost_family_code",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Cost Family Code",
+   "options": "Cost Family Division"
+  },
+  {
+   "fieldname": "cost_package_code",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Cost Package Code",
+   "options": "Cost Package"
+  },
+  {
+   "fieldname": "cost_group_code",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Cost Group Code",
+   "options": "Cost Group"
+  },
+  {
+   "fieldname": "service_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Service Code"
+  },
+  {
+   "fieldname": "column_break_yno5b",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "descriptions",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Descriptions"
+  },
+  {
+   "fieldname": "uom",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Uom"
+  },
+  {
+   "fieldname": "quantity",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Quantity"
+  },
+  {
+   "fieldname": "nos",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Nos"
+  },
+  {
+   "fieldname": "length",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Length"
+  },
+  {
+   "fieldname": "breath",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Breath"
+  },
+  {
+   "fieldname": "depth",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Depth"
+  },
+  {
+   "fieldname": "total_qty",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Total Qty"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-05-28 17:46:59.768036",
+ "modified_by": "Administrator",
+ "module": "Ect Infra Customizations",
+ "name": "Purchase Invoice Measurement Entry",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

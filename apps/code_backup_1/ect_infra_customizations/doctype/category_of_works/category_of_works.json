@@ -1,0 +1,52 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:category_of_works",
+ "creation": "2024-07-04 18:58:28.949920",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "category_of_works",
+  "short_form"
+ ],
+ "fields": [
+  {
+   "fieldname": "category_of_works",
+   "fieldtype": "Data",
+   "label": "Category Of Works",
+   "unique": 1
+  },
+  {
+   "fieldname": "short_form",
+   "fieldtype": "Data",
+   "label": "Short Form"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-07-17 16:52:39.611614",
+ "modified_by": "Administrator",
+ "module": "Ect Infra Customizations",
+ "name": "Category Of Works",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,222 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-05-28 20:09:19.045698",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "work_order_no",
+  "bill_no",
+  "bill_amount",
+  "vendor_invoice_no",
+  "vendor_invoice_amount",
+  "column_break_8jkci",
+  "bill_period_from",
+  "bill_period_to",
+  "total_allocated_amount_inr",
+  "cheque_reference_no",
+  "cheque_reference_date",
+  "select_type",
+  "section_break_deh1o",
+  "description",
+  "uom",
+  "sac_code",
+  "qty",
+  "basic_rate",
+  "basic_amount",
+  "gst",
+  "column_break_g13dz",
+  "gst_amount",
+  "total_value",
+  "current_bill_qty",
+  "upto_previouse_billed_qty",
+  "total_qty",
+  "current_bill_amount",
+  "upto_previous_billed_amount",
+  "total_amount"
+ ],
+ "fields": [
+  {
+   "fieldname": "work_order_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Work Order No"
+  },
+  {
+   "fieldname": "bill_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Bill No"
+  },
+  {
+   "fieldname": "bill_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Bill Amount"
+  },
+  {
+   "fieldname": "column_break_8jkci",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "vendor_invoice_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Vendor Invoice No"
+  },
+  {
+   "fieldname": "vendor_invoice_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Vendor Invoice Amount"
+  },
+  {
+   "fieldname": "bill_period_from",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Bill Period From"
+  },
+  {
+   "fieldname": "bill_period_to",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Bill Period To"
+  },
+  {
+   "fieldname": "section_break_deh1o",
+   "fieldtype": "Section Break",
+   "hidden": 1
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Description"
+  },
+  {
+   "fieldname": "uom",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "UOM"
+  },
+  {
+   "fieldname": "sac_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "SAC Code"
+  },
+  {
+   "fieldname": "qty",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Qty"
+  },
+  {
+   "fieldname": "basic_rate",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Basic Rate"
+  },
+  {
+   "fieldname": "basic_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Basic Amount"
+  },
+  {
+   "fieldname": "gst",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "GST"
+  },
+  {
+   "fieldname": "column_break_g13dz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "gst_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "GST Amount"
+  },
+  {
+   "fieldname": "total_value",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Total Value"
+  },
+  {
+   "fieldname": "current_bill_qty",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Current Bill Qty"
+  },
+  {
+   "fieldname": "upto_previouse_billed_qty",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Upto Previouse Billed Qty"
+  },
+  {
+   "fieldname": "total_qty",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Total Qty"
+  },
+  {
+   "fieldname": "current_bill_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Current Bill Amount"
+  },
+  {
+   "fieldname": "upto_previous_billed_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Upto Previous Billed Amount"
+  },
+  {
+   "fieldname": "total_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Total Amount"
+  },
+  {
+   "fieldname": "total_allocated_amount_inr",
+   "fieldtype": "Currency",
+   "label": "Total Allocated Amount (INR)"
+  },
+  {
+   "fieldname": "cheque_reference_no",
+   "fieldtype": "Data",
+   "label": "Cheque/Reference No"
+  },
+  {
+   "fieldname": "cheque_reference_date",
+   "fieldtype": "Date",
+   "label": "Cheque/Reference Date"
+  },
+  {
+   "fieldname": "select_type",
+   "fieldtype": "Select",
+   "label": "Select Type",
+   "options": "\nMobilization Advance\nRunning Bill Payment"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-11-19 17:30:42.755914",
+ "modified_by": "Administrator",
+ "module": "Ect Infra Customizations",
+ "name": "Purchase Invoice Bill Creation Details",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

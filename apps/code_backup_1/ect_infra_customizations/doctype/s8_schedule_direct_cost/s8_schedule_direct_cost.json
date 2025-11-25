@@ -1,0 +1,101 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "naming_series:",
+ "creation": "2024-05-14 17:24:01.236270",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "job",
+  "column_break_u1nlr",
+  "section_break_jrzah",
+  "job_code",
+  "section_break_vt3yh",
+  "s8_schedule_direct_cost_detail",
+  "company_letter",
+  "business_unit",
+  "naming_series"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_vt3yh",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "s8_schedule_direct_cost_detail",
+   "fieldtype": "Table",
+   "label": "S8 Schedule Direct Cost Detail",
+   "options": "S8 Schedule Direct Cost Detail"
+  },
+  {
+   "fetch_from": "job.job_code",
+   "fieldname": "job_code",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Job Code"
+  },
+  {
+   "fieldname": "job",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Job No",
+   "options": "Job Register",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "job.business_unit",
+   "fieldname": "business_unit",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Business Unit"
+  },
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Naming"
+  },
+  {
+   "fetch_from": "job.company_letter",
+   "fieldname": "company_letter",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Company Letter"
+  },
+  {
+   "fieldname": "column_break_u1nlr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_jrzah",
+   "fieldtype": "Section Break"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-07-19 16:47:41.093962",
+ "modified_by": "Administrator",
+ "module": "Ect Infra Customizations",
+ "name": "S8 Schedule Direct Cost",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

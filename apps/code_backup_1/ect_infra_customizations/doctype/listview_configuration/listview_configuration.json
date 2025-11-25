@@ -1,0 +1,61 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "format:{document}",
+ "creation": "2024-12-26 16:44:55.152640",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "document",
+  "section_break_8fhhu",
+  "listview_config"
+ ],
+ "fields": [
+  {
+   "fieldname": "document",
+   "fieldtype": "Link",
+   "label": "Document",
+   "options": "DocType",
+   "unique": 1
+  },
+  {
+   "fieldname": "section_break_8fhhu",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "listview_config",
+   "fieldtype": "Table",
+   "label": "Listview Config",
+   "options": "Listview Configuration Detail"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-01-04 16:40:23.914163",
+ "modified_by": "Administrator",
+ "module": "Ect Infra Customizations",
+ "name": "Listview Configuration",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1,
+ "track_seen": 1,
+ "track_views": 1
+}

@@ -1,0 +1,83 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:request_no",
+ "creation": "2024-03-13 16:09:02.332344",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "request_no",
+  "type",
+  "column_break_iywac",
+  "creator_name",
+  "status",
+  "job_code",
+  "data"
+ ],
+ "fields": [
+  {
+   "fieldname": "request_no",
+   "fieldtype": "Data",
+   "label": "Request No",
+   "unique": 1
+  },
+  {
+   "fieldname": "type",
+   "fieldtype": "Data",
+   "label": "Type"
+  },
+  {
+   "fieldname": "creator_name",
+   "fieldtype": "Data",
+   "label": "Creator Name"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Not Yet Created\nRequest For Approval\nCreated\nApproved\nAuthorized\nRejected\nResend\nHold"
+  },
+  {
+   "fieldname": "column_break_iywac",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "job_code",
+   "fieldtype": "Data",
+   "label": "Job Code"
+  },
+  {
+   "fieldname": "data",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Data"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-07-09 15:50:28.969943",
+ "modified_by": "Administrator",
+ "module": "Ect Infra Customizations",
+ "name": "BOQ Register",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,279 @@
+{
+ "actions": [],
+ "autoname": "format:{companyletter}-{bussiness_unit}-{YYYY}-{MM}-{JWH}-{###}",
+ "creation": "2023-12-27 19:06:10.641720",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "job_code_nohub",
+  "job_warehouse_code",
+  "data_creation",
+  "data_approval",
+  "month_date_year",
+  "warehouse_type",
+  "column_break_vxocs",
+  "warehouse_scale",
+  "warehouse_name",
+  "latitude",
+  "longitude",
+  "amended_from",
+  "address_html",
+  "address_section",
+  "address",
+  "bill_address",
+  "warehouse_address",
+  "additional_address_1",
+  "column_break_k17rd",
+  "store_address",
+  "store2_address",
+  "additional_address_2",
+  "mini_warehouse",
+  "attachments_section",
+  "attach_file_1",
+  "attach_file_2",
+  "attach_file_3",
+  "description",
+  "companyletter",
+  "bussiness_unit",
+  "job_request_no",
+  "company_name"
+ ],
+ "fields": [
+  {
+   "fieldname": "warehouse_type",
+   "fieldtype": "Link",
+   "label": "Warehouse Type",
+   "options": "Job Warehouse Type",
+   "reqd": 1
+  },
+  {
+   "fieldname": "warehouse_scale",
+   "fieldtype": "Link",
+   "label": "Warehouse Scale",
+   "options": "Job Warehouse Scale",
+   "reqd": 1
+  },
+  {
+   "fieldname": "data_creation",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Data Creation",
+   "options": "\nUnincorporated JV\nTFL \u2013 Region\nRegions\nMD Office\nHead Office\nFactories\nOther Units\nWarehouse-Doc Creator\nWarehouse-Doc Approver\nProject Site",
+   "reqd": 1
+  },
+  {
+   "fieldname": "warehouse_name",
+   "fieldtype": "Data",
+   "label": "Warehouse Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "data_approval",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Data Approval",
+   "options": "\nUnincorporated JV\nTFL \u2013 Region\nRegions\nMD Office\nHead Office\nFactories\nOther Units\nWarehouse-Doc Creator\nWarehouse-Doc Approver\nProject Site",
+   "reqd": 1
+  },
+  {
+   "fieldname": "latitude",
+   "fieldtype": "Data",
+   "label": "Latitude",
+   "reqd": 1
+  },
+  {
+   "fieldname": "month_date_year",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_vxocs",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Job Warehouse",
+   "print_hide": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "address_html",
+   "fieldtype": "HTML"
+  },
+  {
+   "fetch_from": "job_code_no_hub.primary_address",
+   "fieldname": "address",
+   "fieldtype": "Link",
+   "label": " Primary Address",
+   "options": "Address"
+  },
+  {
+   "fetch_from": "job_code_no_hub.bill_address",
+   "fieldname": "bill_address",
+   "fieldtype": "Link",
+   "label": "Bill Address",
+   "options": "Address"
+  },
+  {
+   "fetch_from": "job_code_no_hub.warehouse_address",
+   "fieldname": "warehouse_address",
+   "fieldtype": "Link",
+   "label": "Warehouse Address",
+   "options": "Address"
+  },
+  {
+   "fetch_from": "job_code_no_hub.store_address",
+   "fieldname": "store_address",
+   "fieldtype": "Link",
+   "label": "Store Address",
+   "options": "Address"
+  },
+  {
+   "fetch_from": "job_code_no_hub.store2_address",
+   "fieldname": "store2_address",
+   "fieldtype": "Link",
+   "label": "Store2 address",
+   "options": "Address"
+  },
+  {
+   "fieldname": "address_section",
+   "fieldtype": "Tab Break",
+   "label": "Address"
+  },
+  {
+   "fieldname": "column_break_k17rd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "attachments_section",
+   "fieldtype": "Section Break",
+   "label": "Attachments"
+  },
+  {
+   "fieldname": "attach_file_1",
+   "fieldtype": "Attach",
+   "label": "Attach File 1"
+  },
+  {
+   "fieldname": "attach_file_2",
+   "fieldtype": "Attach",
+   "label": "Attach File 2"
+  },
+  {
+   "fieldname": "attach_file_3",
+   "fieldtype": "Attach",
+   "label": "Attach File 3"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text",
+   "label": "Description"
+  },
+  {
+   "fetch_from": "job_code_no_hub.job_warehouse_code",
+   "fieldname": "job_warehouse_code",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Job Warehouse Code"
+  },
+  {
+   "fetch_from": "job_code_no_hub.companyletter",
+   "fieldname": "companyletter",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "companyletter"
+  },
+  {
+   "fetch_from": "job_code_no_hub.bussiness_unit",
+   "fieldname": "bussiness_unit",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "business_unit"
+  },
+  {
+   "fetch_from": "job_code_no_hub.job_request_no",
+   "fieldname": "job_request_no",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Job request no"
+  },
+  {
+   "fieldname": "additional_address_1",
+   "fieldtype": "Data",
+   "label": "Additional Address 1",
+   "options": "Address"
+  },
+  {
+   "fieldname": "additional_address_2",
+   "fieldtype": "Link",
+   "label": "Additional Address 2",
+   "options": "Address"
+  },
+  {
+   "fieldname": "job_code_nohub",
+   "fieldtype": "Select",
+   "label": "Job Code No/Hub",
+   "set_only_once": 1
+  },
+  {
+   "fieldname": "longitude",
+   "fieldtype": "Data",
+   "label": "Longitude",
+   "reqd": 1
+  },
+  {
+   "fieldname": "company_name",
+   "fieldtype": "Data",
+   "label": "Company Name"
+  },
+  {
+   "fieldname": "mini_warehouse",
+   "fieldtype": "Link",
+   "label": "Mini Warehouse",
+   "options": "Warehouse",
+   "reqd": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [
+  {
+   "link_doctype": "Job Register",
+   "link_fieldname": "job_request_no"
+  },
+  {
+   "link_doctype": "Address",
+   "link_fieldname": "address_title"
+  }
+ ],
+ "modified": "2025-04-11 18:38:29.484577",
+ "modified_by": "Administrator",
+ "module": "Ect Infra Customizations",
+ "name": "Job Warehouse",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,69 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "naming_series:",
+ "creation": "2024-05-20 11:00:42.221484",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "work_breakdown_structure",
+  "work_breakdown_structure_ii",
+  "naming_series",
+  "code"
+ ],
+ "fields": [
+  {
+   "fieldname": "work_breakdown_structure",
+   "fieldtype": "Link",
+   "label": "Work Breakdown Structure",
+   "options": "Work Breakdown Structure I"
+  },
+  {
+   "fieldname": "work_breakdown_structure_ii",
+   "fieldtype": "Data",
+   "label": "Work Breakdown Structure II"
+  },
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Naming Series"
+  },
+  {
+   "fetch_from": "work_breakdown_structure.code",
+   "fieldname": "code",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "code"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-05-20 11:34:00.279899",
+ "modified_by": "Administrator",
+ "module": "Ect Infra Customizations",
+ "name": "Work Breakdown Structure II",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "work_breakdown_structure_ii"
+}

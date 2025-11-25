@@ -1,0 +1,254 @@
+{
+ "actions": [],
+ "autoname": "field:job_request_no",
+ "creation": "2024-01-02 17:40:34.991717",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "job_profile_detail_section",
+  "job_request_no",
+  "request_type",
+  "company",
+  "column_break_f3kxl",
+  "business_unit",
+  "company_letter",
+  "contract_value",
+  "request_date",
+  "job_short_description",
+  "status",
+  "job_mis_detail_section",
+  "doc_number",
+  "request_type_mis",
+  "request_date_mis",
+  "job_profile_no",
+  "column_break_sosax",
+  "work_order_number",
+  "job_code",
+  "status_mis",
+  "job_warehouse_detail_section",
+  "doc_number_warehouse",
+  "request_type_warehouse",
+  "request_date_warehose",
+  "column_break_xbhks",
+  "warehouse_code",
+  "warehouse_location",
+  "status_warehouse",
+  "contract_value_exgst",
+  "name1",
+  "fdgfd"
+ ],
+ "fields": [
+  {
+   "fieldname": "request_type",
+   "fieldtype": "Data",
+   "label": "Request Type ",
+   "read_only": 1
+  },
+  {
+   "fieldname": "request_date",
+   "fieldtype": "Data",
+   "label": "Request Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status Profile",
+   "options": "Not Yet Created\nRequest For Approval\nCreated\nApproved\nAuthorized\nRejected\nResend\nHold",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.request_type==\"Job MIS\";",
+   "fieldname": "job_profile_no",
+   "fieldtype": "Data",
+   "label": "Job Profile No",
+   "read_only": 1
+  },
+  {
+   "fieldname": "job_code",
+   "fieldtype": "Data",
+   "label": "Job code",
+   "read_only": 1
+  },
+  {
+   "fieldname": "work_order_number",
+   "fieldtype": "Data",
+   "label": "Work Order Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "warehouse_location",
+   "fieldtype": "Data",
+   "label": "Warehouse Location",
+   "read_only": 1
+  },
+  {
+   "fieldname": "warehouse_code",
+   "fieldtype": "Data",
+   "label": "Warehouse Code",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_f3kxl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "job_profile_detail_section",
+   "fieldtype": "Section Break",
+   "label": "Job Profile Detail"
+  },
+  {
+   "fieldname": "job_mis_detail_section",
+   "fieldtype": "Tab Break",
+   "label": "Job MIS Detail",
+   "read_only": 1
+  },
+  {
+   "fieldname": "job_warehouse_detail_section",
+   "fieldtype": "Tab Break",
+   "label": "Job Warehouse Detail"
+  },
+  {
+   "fieldname": "job_request_no",
+   "fieldtype": "Data",
+   "label": "Doc Number Profile",
+   "read_only": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "doc_number",
+   "fieldtype": "Data",
+   "label": "Doc Number MIS",
+   "read_only": 1
+  },
+  {
+   "fieldname": "request_type_mis",
+   "fieldtype": "Data",
+   "label": "Request Type MIS",
+   "read_only": 1
+  },
+  {
+   "fieldname": "request_date_mis",
+   "fieldtype": "Data",
+   "label": "Request Date MIS",
+   "read_only": 1
+  },
+  {
+   "fieldname": "status_mis",
+   "fieldtype": "Select",
+   "label": "Status MIS",
+   "options": "Not Yet Created\nRequest For Approval\nCreated\nApproved\nAuthorized\nRejected\nResend\nHold",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_sosax",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "doc_number_warehouse",
+   "fieldtype": "Data",
+   "label": "Doc Number Warehouse",
+   "read_only": 1
+  },
+  {
+   "fieldname": "request_type_warehouse",
+   "fieldtype": "Data",
+   "label": "Request Type Warehouse",
+   "read_only": 1
+  },
+  {
+   "fieldname": "request_date_warehose",
+   "fieldtype": "Date",
+   "label": "Request Date Warehose",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_xbhks",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "status_warehouse",
+   "fieldtype": "Select",
+   "label": "Status Warehouse",
+   "options": "Not Yet Created\nRequest For Approval\nCreated\nApproved\nAuthorized\nRejected\nResend\nHold",
+   "read_only": 1
+  },
+  {
+   "fieldname": "contract_value",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Contract Value"
+  },
+  {
+   "fieldname": "company_letter",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Company letter"
+  },
+  {
+   "fieldname": "job_short_description",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Job Short Description"
+  },
+  {
+   "fieldname": "contract_value_exgst",
+   "fieldtype": "Currency",
+   "hidden": 1,
+   "label": "Contract Value EX.GST"
+  },
+  {
+   "fieldname": "name1",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "name"
+  },
+  {
+   "fieldname": "fdgfd",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "fdgfd"
+  },
+  {
+   "fieldname": "business_unit",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Business Unit"
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-06-11 14:56:36.059020",
+ "modified_by": "Administrator",
+ "module": "Ect Infra Customizations",
+ "name": "Job Register",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "job_code"
+}

@@ -1,0 +1,305 @@
+{
+ "actions": [],
+ "autoname": "format:{companyletter}-{bussiness_unit}-{YYYY}-{MM}-{JMIS}-{###}",
+ "creation": "2023-12-27 19:15:30.579045",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "job_profile_detail_section",
+  "job_request_no",
+  "job_code",
+  "job_warehouse_code",
+  "category",
+  "main_tag",
+  "operation_group",
+  "financial_year",
+  "month_date_year",
+  "nature",
+  "column_break_xj7av",
+  "project_status",
+  "tfl_tag",
+  "project_type",
+  "tender_status",
+  "gst_state",
+  "gstin",
+  "pan_no",
+  "amended_from",
+  "address_html",
+  "attachments_tab",
+  "attach_file_1",
+  "attach_file_2",
+  "attach_file_3",
+  "description",
+  "section_break_2ffuh",
+  "primary_address",
+  "bill_address",
+  "warehouse_address",
+  "store_address",
+  "store2_address",
+  "companyletter",
+  "bussiness_unit",
+  "warehouse_number",
+  "company_name"
+ ],
+ "fields": [
+  {
+   "fieldname": "category",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Category",
+   "options": "Job  Category",
+   "reqd": 1
+  },
+  {
+   "fieldname": "main_tag",
+   "fieldtype": "Select",
+   "label": "Main Tag",
+   "options": "\nSupply\nOthers",
+   "reqd": 1
+  },
+  {
+   "fieldname": "operation_group",
+   "fieldtype": "Link",
+   "label": "Operation Group",
+   "options": "Job Operation Group",
+   "reqd": 1
+  },
+  {
+   "fieldname": "financial_year",
+   "fieldtype": "Link",
+   "label": "Financial year",
+   "options": "Fiscal Year",
+   "reqd": 1
+  },
+  {
+   "fieldname": "nature",
+   "fieldtype": "Link",
+   "label": "Nature",
+   "options": "Job Nature",
+   "reqd": 1
+  },
+  {
+   "fieldname": "project_status",
+   "fieldtype": "Select",
+   "label": "Project Status",
+   "options": "\nSupply & Execution\nManufacturing Supply\nO&M\nQuarry Standalone\nDesign\nTrading Supply\nReady Mix Concrete\nNot Applicable",
+   "reqd": 1
+  },
+  {
+   "fieldname": "tfl_tag",
+   "fieldtype": "Select",
+   "label": "TFL Tag",
+   "options": "\nTFL Job\nRegular Job"
+  },
+  {
+   "fieldname": "project_type",
+   "fieldtype": "Link",
+   "label": "Project Type",
+   "options": "Job Project Type",
+   "reqd": 1
+  },
+  {
+   "fieldname": "tender_status",
+   "fieldtype": "Select",
+   "label": "Tender Status",
+   "options": "\nAgreement Executed\nWork Order\nLOI/LOA",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_xj7av",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "job_profile_detail_section",
+   "fieldtype": "Section Break",
+   "label": "Job MIS Detail"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Job MIS",
+   "print_hide": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "address_html",
+   "fieldtype": "HTML"
+  },
+  {
+   "fieldname": "pan_no",
+   "fieldtype": "Data",
+   "label": "PAN",
+   "reqd": 1
+  },
+  {
+   "fieldname": "attachments_tab",
+   "fieldtype": "Tab Break",
+   "label": "Attachments"
+  },
+  {
+   "fieldname": "attach_file_1",
+   "fieldtype": "Attach",
+   "label": "Attach File 1"
+  },
+  {
+   "fieldname": "attach_file_2",
+   "fieldtype": "Attach",
+   "label": "Attach File 2"
+  },
+  {
+   "fieldname": "attach_file_3",
+   "fieldtype": "Attach",
+   "label": "Attach File 3"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text",
+   "label": "Description"
+  },
+  {
+   "fetch_from": "job_request_no.job_code",
+   "fieldname": "job_code",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "in_list_view": 1,
+   "label": "Job Code"
+  },
+  {
+   "fieldname": "gstin",
+   "fieldtype": "Data",
+   "label": "GSTIN",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "job_request_no.job_warehouse_code",
+   "fieldname": "job_warehouse_code",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Job Warehouse  Code"
+  },
+  {
+   "fieldname": "section_break_2ffuh",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fetch_from": "job_request_no.address",
+   "fieldname": "primary_address",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": " Primary Address"
+  },
+  {
+   "fetch_from": "job_request_no.bill_address",
+   "fieldname": "bill_address",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": " Bill Address"
+  },
+  {
+   "fieldname": "warehouse_address",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Warehouse Address"
+  },
+  {
+   "fieldname": "store_address",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": " Store Address"
+  },
+  {
+   "fieldname": "store2_address",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": " Store2 Address"
+  },
+  {
+   "fieldname": "job_request_no",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Job Request No",
+   "options": "Job Profile",
+   "reqd": 1
+  },
+  {
+   "fieldname": "month_date_year",
+   "fieldtype": "Date",
+   "label": "WO/LOI Date"
+  },
+  {
+   "fetch_from": "job_request_no.company_letter",
+   "fieldname": "companyletter",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "companyletter"
+  },
+  {
+   "fetch_from": "job_request_no.business_unit_short_form",
+   "fieldname": "bussiness_unit",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "bussiness unit"
+  },
+  {
+   "fetch_from": "job_request_no.contract_no",
+   "fieldname": "warehouse_number",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Warehouse Number"
+  },
+  {
+   "fieldname": "gst_state",
+   "fieldtype": "Data",
+   "label": "GST State"
+  },
+  {
+   "fetch_from": "job_request_no.company_name",
+   "fieldname": "company_name",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Company Name"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [
+  {
+   "link_doctype": "Job Register",
+   "link_fieldname": "job_request_no"
+  },
+  {
+   "link_doctype": "Address",
+   "link_fieldname": "address_title"
+  }
+ ],
+ "modified": "2024-07-26 13:23:51.601345",
+ "modified_by": "Administrator",
+ "module": "Ect Infra Customizations",
+ "name": "Job MIS",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1,
+ "track_seen": 1,
+ "track_views": 1
+}
